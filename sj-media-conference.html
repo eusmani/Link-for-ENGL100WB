@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SJ Media Marketing Conference 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue-dark: #2d3896;
+      --blue-mid: #3b4db8;
+      --blue-light: #7b8fd4;
+      --blue-pale: #a8b8e8;
+      --accent-blue: #3d5af1;
+      --title-blue: #2d3896;
+      --text-dark: #1a1a2e;
+      --text-body: #2c2c4a;
+      --white: #ffffff;
+      --off-white: #f8f9ff;
+      --card-bg: #ffffff;
+      --shadow: 0 4px 24px rgba(45,56,150,0.10);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito Sans', sans-serif;
+      color: var(--text-body);
+      background: var(--off-white);
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ─────────────────────────────────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(45,56,150,0.97);
+      backdrop-filter: blur(12px);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 3rem;
+      height: 64px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.25);
+    }
+    .nav-brand {
+      display: flex; align-items: center; gap: 0.75rem;
+      text-decoration: none;
+    }
+    .nav-logo-circle {
+      width: 38px; height: 38px;
+      background: white;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900; font-size: 14px;
+      color: var(--blue-dark);
+      letter-spacing: -0.5px;
+    }
+    .nav-title {
+      color: white;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800; font-size: 1rem;
+      letter-spacing: 0.02em;
+    }
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: white; }
+
+    /* ── SECTIONS ─────────────────────────────────────── */
+    section {
+      min-height: 100vh;
+      display: flex; align-items: center;
+      padding: 100px 0 60px;
+    }
+
+    .container {
+      width: 100%; max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 3.5rem;
+    }
+
+    /* ── SLIDE 1: HERO ─────────────────────────────────── */
+    #hero {
+      background: var(--blue-dark);
+      position: relative;
+      overflow: hidden;
+      min-height: 100vh;
+    }
+    #hero::before {
+      content: '';
+      position: absolute; top: 0; right: 0;
+      width: 340px; height: 200px;
+      background: rgba(255,255,255,0.07);
+      clip-path: polygon(60% 0%, 100% 0%, 100% 100%, 0% 0%);
+    }
+    #hero::after {
+      content: '';
+      position: absolute; top: 0; right: 100px;
+      width: 160px; height: 160px;
+      background: rgba(255,255,255,0.05);
+      clip-path: polygon(100% 0%, 100% 100%, 0% 0%);
+    }
+    .hero-geo-1 {
+      position: absolute; top: 10px; right: 10px;
+      width: 200px; height: 120px;
+      background: rgba(100,120,220,0.35);
+      clip-path: polygon(50% 0%, 100% 0%, 100% 100%);
+    }
+    .hero-geo-2 {
+      position: absolute; top: 10px; right: 220px;
+      width: 120px; height: 120px;
+      background: rgba(150,170,240,0.25);
+      clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
+    }
+    .hero-geo-3 {
+      position: absolute; bottom: 0; left: 0;
+      width: 300px; height: 200px;
+      background: rgba(0,0,0,0.15);
+      clip-path: polygon(0% 100%, 100% 100%, 0% 0%);
+    }
+    .hero-inner {
+      display: flex; align-items: center;
+      gap: 4rem;
+      position: relative; z-index: 2;
+    }
+    .hero-text { flex: 1; }
+    .hero-text h1 {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 300;
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      color: white;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+    .hero-logo-box {
+      flex: 0 0 320px;
+      background: white;
+      border-radius: 4px;
+      padding: 2.5rem;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 1rem;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.25);
+    }
+    .sj-logo-svg { width: 110px; height: 90px; }
+    .sj-media-text {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 1.5rem;
+      letter-spacing: 0.06em;
+      color: var(--blue-dark);
+    }
+    .sj-media-text span { color: #e8503a; }
+
+    /* ── SLIDE 2: PURPOSE ─────────────────────────────── */
+    #purpose {
+      background: white;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .slide-title {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      color: var(--title-blue);
+      margin-bottom: 2rem;
+      line-height: 1.2;
+    }
+    .bullet-list {
+      list-style: none;
+      display: flex; flex-direction: column; gap: 1.1rem;
+    }
+    .bullet-list li {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      font-size: 1.1rem; line-height: 1.5;
+      color: var(--text-body);
+      font-weight: 400;
+    }
+    .bullet-list li .icon {
+      flex-shrink: 0;
+      width: 22px; height: 22px;
+      margin-top: 2px;
+      color: var(--title-blue);
+      font-size: 1rem;
+    }
+    .slide-img {
+      width: 100%;
+      border-radius: 6px;
+      object-fit: cover;
+      aspect-ratio: 4/3;
+      box-shadow: var(--shadow);
+    }
+    /* placeholder images via gradient */
+    .img-placeholder {
+      width: 100%;
+      aspect-ratio: 4/3;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #1a2060 0%, #3d5af1 50%, #6a7fd4 100%);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+    .img-placeholder-text {
+      position: absolute;
+      color: white;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      text-align: center;
+      padding: 1rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    }
+    .conference-banner {
+      position: absolute; left: 12px; top: 30%;
+      background: rgba(255,255,255,0.12);
+      color: white; padding: 6px 10px;
+      font-size: 0.65rem; font-weight: 700;
+      line-height: 1.3;
+      border-left: 3px solid #3d5af1;
+    }
+
+    /* ── SLIDE 3: WHEN & WHERE ────────────────────────── */
+    #when-where {
+      background: white;
+    }
+
+    /* ── SLIDE 4: ACTIVITIES ──────────────────────────── */
+    #activities {
+      background: var(--off-white);
+    }
+
+    /* ── SLIDE 5 & 6: CHALLENGES ──────────────────────── */
+    #challenge1, #challenge2 {
+      background: white;
+    }
+    .challenge-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .challenge-col h3 {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.5rem;
+    }
+    .challenge-col.problem h3 {
+      color: #555;
+      border-bottom: 2px solid #ddd;
+    }
+    .challenge-col.resolution h3 {
+      color: var(--title-blue);
+      border-bottom: 2px solid var(--title-blue);
+    }
+    .challenge-bullet {
+      list-style: none;
+      display: flex; flex-direction: column; gap: 0.85rem;
+    }
+    .challenge-bullet li {
+      display: flex; align-items: flex-start; gap: 0.65rem;
+      font-size: 1.05rem; line-height: 1.5;
+    }
+    .challenge-bullet li .sym {
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-size: 1rem;
+    }
+    .problem .sym { color: #666; }
+    .resolution .sym { color: var(--title-blue); }
+    .sub-bullet {
+      margin-top: 0.5rem;
+      margin-left: 1.5rem;
+      list-style: none;
+      display: flex; flex-direction: column; gap: 0.5rem;
+    }
+    .sub-bullet li {
+      display: flex; align-items: flex-start; gap: 0.5rem;
+      font-size: 0.95rem; color: #444;
+    }
+    .sub-bullet li .sym { color: #888; font-size: 0.85rem; margin-top: 3px; }
+
+    /* ── SLIDE 7: FINAL OVERVIEW ──────────────────────── */
+    #final-overview {
+      background: var(--off-white);
+    }
+
+    /* ── SLIDE 8: Q&A ──────────────────────────────────── */
+    #qa {
+      background: white;
+      text-align: center;
+      flex-direction: column;
+      justify-content: center;
+    }
+    #qa .container {
+      display: flex; flex-direction: column; align-items: center;
+    }
+    .qa-title {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 300;
+      font-size: clamp(3.5rem, 8vw, 6rem);
+      color: var(--title-blue);
+      margin-bottom: 1rem;
+    }
+    .thank-you {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 300;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      color: var(--title-blue);
+      margin-bottom: 3rem;
+    }
+    .website-block {
+      font-size: 1.1rem;
+      color: var(--title-blue);
+    }
+    .website-block a {
+      color: #d45b8a;
+      text-decoration: underline;
+      display: block;
+      margin-top: 0.25rem;
+      font-size: 1.1rem;
+    }
+
+    /* ── SCROLL INDICATOR ─────────────────────────────── */
+    .scroll-dots {
+      position: fixed; right: 1.5rem; top: 50%; transform: translateY(-50%);
+      display: flex; flex-direction: column; gap: 0.6rem;
+      z-index: 99;
+    }
+    .scroll-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: rgba(45,56,150,0.25);
+      cursor: pointer;
+      transition: all 0.3s;
+      border: none;
+    }
+    .scroll-dot.active {
+      background: var(--blue-dark);
+      transform: scale(1.4);
+    }
+
+    /* ── FADE-IN ANIMATIONS ───────────────────────────── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .fade-in-delay-1 { transition-delay: 0.1s; }
+    .fade-in-delay-2 { transition-delay: 0.2s; }
+    .fade-in-delay-3 { transition-delay: 0.35s; }
+
+    /* ── RESPONSIVE ───────────────────────────────────── */
+    @media (max-width: 800px) {
+      .two-col, .challenge-grid { grid-template-columns: 1fr; gap: 2rem; }
+      nav { padding: 0 1.5rem; }
+      .nav-links { display: none; }
+      .container { padding: 0 1.5rem; }
+      .hero-inner { flex-direction: column; gap: 2rem; }
+      .hero-logo-box { max-width: 260px; }
+      .scroll-dots { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-brand">
+    <div class="nav-logo-circle">SJ</div>
+    <span class="nav-title">SJ MEDIA</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#purpose">Purpose</a></li>
+    <li><a href="#when-where">When &amp; Where</a></li>
+    <li><a href="#activities">Activities</a></li>
+    <li><a href="#challenge1">Challenges</a></li>
+    <li><a href="#final-overview">Overview</a></li>
+    <li><a href="#qa">Q&amp;A</a></li>
+  </ul>
+</nav>
+
+<!-- SCROLL DOTS -->
+<div class="scroll-dots" id="scrollDots">
+  <button class="scroll-dot active" data-target="hero"></button>
+  <button class="scroll-dot" data-target="purpose"></button>
+  <button class="scroll-dot" data-target="when-where"></button>
+  <button class="scroll-dot" data-target="activities"></button>
+  <button class="scroll-dot" data-target="challenge1"></button>
+  <button class="scroll-dot" data-target="challenge2"></button>
+  <button class="scroll-dot" data-target="final-overview"></button>
+  <button class="scroll-dot" data-target="qa"></button>
+</div>
+
+<!-- SLIDE 1: HERO -->
+<section id="hero">
+  <div class="hero-geo-1"></div>
+  <div class="hero-geo-2"></div>
+  <div class="hero-geo-3"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text fade-in">
+        <h1>SJ Media<br>Marketing<br>Conference<br>2026</h1>
+      </div>
+      <div class="hero-logo-box fade-in fade-in-delay-2">
+        <!-- SJ Media Logo Recreation -->
+        <svg class="sj-logo-svg" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+          <!-- Play button shape background -->
+          <defs>
+            <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#8b3cf7"/>
+              <stop offset="100%" style="stop-color:#2d3896"/>
+            </linearGradient>
+            <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#f97316"/>
+              <stop offset="100%" style="stop-color:#fbbf24"/>
+            </linearGradient>
+          </defs>
+          <!-- Main shape: rounded triangle play button -->
+          <path d="M10,10 Q10,5 15,5 L80,5 Q100,5 105,20 L105,80 Q105,95 90,95 L15,95 Q10,95 10,90 Z" fill="url(#bgGrad)" opacity="0.9"/>
+          <!-- Orange accent triangle -->
+          <path d="M60,15 L105,15 L105,65 Z" fill="url(#orangeGrad)" opacity="0.85"/>
+          <!-- SJ text -->
+          <text x="22" y="68" font-family="Nunito, sans-serif" font-weight="900" font-size="42" fill="white">SJ</text>
+          <!-- speed dots -->
+          <circle cx="95" cy="20" r="3" fill="white" opacity="0.7"/>
+          <circle cx="102" cy="14" r="2.5" fill="white" opacity="0.5"/>
+          <circle cx="108" cy="9" r="2" fill="white" opacity="0.35"/>
+        </svg>
+        <div class="sj-media-text">SJ <span>MEDIA</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 2: PURPOSE OF CONFERENCE -->
+<section id="purpose">
+  <div class="container">
+    <div class="two-col">
+      <div class="fade-in">
+        <h2 class="slide-title">Purpose of<br>Conference</h2>
+        <ul class="bullet-list">
+          <li>
+            <span class="icon">❖</span>
+            <span>Improve social media presence &amp; content creation</span>
+          </li>
+          <li>
+            <span class="icon">❖</span>
+            <span>Strengthen relationships with audience and competitors</span>
+          </li>
+          <li>
+            <span class="icon">❖</span>
+            <span>Promotes the exchange of knowledge on new marketing strategies incorporating new technologies</span>
+          </li>
+        </ul>
+      </div>
+      <div class="fade-in fade-in-delay-2">
+        <div class="img-placeholder">
+          <!-- Conference hall illustration -->
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;">
+            <defs>
+              <linearGradient id="hallGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#0f1a5c"/>
+                <stop offset="60%" style="stop-color:#1e2f8a"/>
+                <stop offset="100%" style="stop-color:#3a4fc8"/>
+              </linearGradient>
+              <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e040fb"/>
+                <stop offset="50%" style="stop-color:#3d5af1"/>
+                <stop offset="100%" style="stop-color:#00bcd4"/>
+              </linearGradient>
+              <radialGradient id="spotLight" cx="50%" cy="0%" r="60%">
+                <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.15"/>
+                <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0"/>
+              </radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="url(#hallGrad)"/>
+            <!-- stage screen -->
+            <rect x="60" y="20" width="280" height="110" rx="4" fill="url(#screenGrad)" opacity="0.9"/>
+            <!-- screen text -->
+            <text x="100" y="60" font-family="sans-serif" font-weight="700" font-size="11" fill="white">SJ MEDIA</text>
+            <text x="100" y="76" font-family="sans-serif" font-weight="700" font-size="9" fill="white">MARKETING</text>
+            <text x="100" y="91" font-family="sans-serif" font-weight="700" font-size="9" fill="white">CONFERENCE</text>
+            <rect x="195" y="40" width="110" height="75" rx="2" fill="rgba(255,255,255,0.1)"/>
+            <text x="210" y="68" font-family="sans-serif" font-weight="700" font-size="10" fill="white">WELCOME TO THE</text>
+            <text x="210" y="83" font-family="sans-serif" font-weight="900" font-size="11" fill="white">OPENING SESSION</text>
+            <!-- spotlight -->
+            <ellipse cx="200" cy="140" rx="80" ry="30" fill="rgba(255,255,255,0.08)"/>
+            <!-- stage -->
+            <rect x="120" y="135" width="160" height="15" rx="3" fill="rgba(0,0,0,0.3)"/>
+            <!-- crowd rows -->
+            <g opacity="0.6">
+              <!-- row 1 (closest) -->
+              <ellipse cx="80" cy="240" rx="12" ry="14" fill="#1a237e"/>
+              <ellipse cx="115" cy="238" rx="12" ry="14" fill="#1a237e"/>
+              <ellipse cx="150" cy="241" rx="12" ry="14" fill="#283593"/>
+              <ellipse cx="185" cy="237" rx="12" ry="14" fill="#1a237e"/>
+              <ellipse cx="220" cy="240" rx="12" ry="14" fill="#283593"/>
+              <ellipse cx="255" cy="238" rx="12" ry="14" fill="#1a237e"/>
+              <ellipse cx="290" cy="241" rx="12" ry="14" fill="#283593"/>
+              <ellipse cx="325" cy="237" rx="12" ry="14" fill="#1a237e"/>
+              <!-- row 2 -->
+              <ellipse cx="65" cy="210" rx="10" ry="12" fill="#283593"/>
+              <ellipse cx="95" cy="208" rx="10" ry="12" fill="#1a237e"/>
+              <ellipse cx="130" cy="211" rx="10" ry="12" fill="#283593"/>
+              <ellipse cx="165" cy="207" rx="10" ry="12" fill="#1a237e"/>
+              <ellipse cx="200" cy="210" rx="10" ry="12" fill="#283593"/>
+              <ellipse cx="235" cy="208" rx="10" ry="12" fill="#1a237e"/>
+              <ellipse cx="270" cy="211" rx="10" ry="12" fill="#283593"/>
+              <ellipse cx="305" cy="207" rx="10" ry="12" fill="#1a237e"/>
+              <ellipse cx="340" cy="210" rx="10" ry="12" fill="#283593"/>
+              <!-- row 3 -->
+              <ellipse cx="75" cy="185" rx="8" ry="10" fill="#3949ab"/>
+              <ellipse cx="105" cy="183" rx="8" ry="10" fill="#283593"/>
+              <ellipse cx="140" cy="186" rx="8" ry="10" fill="#3949ab"/>
+              <ellipse cx="175" cy="182" rx="8" ry="10" fill="#283593"/>
+              <ellipse cx="210" cy="185" rx="8" ry="10" fill="#3949ab"/>
+              <ellipse cx="245" cy="183" rx="8" ry="10" fill="#283593"/>
+              <ellipse cx="280" cy="186" rx="8" ry="10" fill="#3949ab"/>
+              <ellipse cx="315" cy="182" rx="8" ry="10" fill="#283593"/>
+            </g>
+            <!-- phone lights -->
+            <rect x="82" y="225" width="5" height="3" rx="1" fill="#64b5f6" opacity="0.8"/>
+            <rect x="155" y="228" width="5" height="3" rx="1" fill="#64b5f6" opacity="0.7"/>
+            <rect x="220" y="225" width="5" height="3" rx="1" fill="#64b5f6" opacity="0.8"/>
+            <rect x="290" y="227" width="5" height="3" rx="1" fill="#64b5f6" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 3: WHEN & WHERE -->
+<section id="when-where">
+  <div class="container">
+    <div class="two-col">
+      <div class="fade-in">
+        <h2 class="slide-title">When &amp; Where</h2>
+        <ul class="bullet-list" style="gap:1.4rem;">
+          <li style="align-items:flex-start; flex-direction:column; gap:0.4rem;">
+            <div style="display:flex;align-items:flex-start;gap:0.75rem;">
+              <span class="icon" style="color:#333;">➤</span>
+              <span style="font-weight:600;">March 26, 2026 to March 27, 2026</span>
+            </div>
+            <div style="margin-left:1.75rem; display:flex; align-items:flex-start; gap:0.5rem; color:#555;">
+              <span>○</span><span>From 9am to 5pm</span>
+            </div>
+          </li>
+          <li style="align-items:flex-start; flex-direction:column; gap:0.4rem;">
+            <div style="display:flex;align-items:flex-start;gap:0.75rem;">
+              <span class="icon" style="color:#333;">➤</span>
+              <span style="font-weight:600;">Conference will be held at Fairmont Hotel in San Francisco</span>
+            </div>
+            <div style="margin-left:1.75rem; display:flex; flex-direction:column; gap:0.4rem;">
+              <div style="display:flex;align-items:flex-start;gap:0.5rem; color:#555;">
+                <span>○</span><span>Fairmont San Francisco 950 Mason Street, San Francisco, CA 94106</span>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:0.5rem; color:#555;">
+                <span>○</span><span>Hotel Rooms will be provided by SJ Media</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="fade-in fade-in-delay-2">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;">
+            <defs>
+              <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" style="stop-color:#87CEEB"/>
+                <stop offset="100%" style="stop-color:#E0F0FF"/>
+              </linearGradient>
+            </defs>
+            <!-- sky -->
+            <rect width="400" height="300" fill="url(#skyGrad)"/>
+            <!-- ground/street -->
+            <rect y="220" width="400" height="80" fill="#b8c4c8"/>
+            <rect y="218" width="400" height="4" fill="#9aacb0"/>
+            <!-- streetcar tracks -->
+            <line x1="80" y1="222" x2="80" y2="300" stroke="#888" stroke-width="2"/>
+            <line x1="85" y1="222" x2="85" y2="300" stroke="#888" stroke-width="2"/>
+            <!-- Fairmont building -->
+            <rect x="60" y="40" width="280" height="185" rx="2" fill="#e8ddd0"/>
+            <rect x="60" y="40" width="280" height="20" rx="2" fill="#d4c4b0"/>
+            <!-- building windows grid -->
+            <g fill="#a0b8d0" opacity="0.8">
+              <rect x="80" y="70" width="18" height="24" rx="2"/>
+              <rect x="110" y="70" width="18" height="24" rx="2"/>
+              <rect x="140" y="70" width="18" height="24" rx="2"/>
+              <rect x="170" y="70" width="18" height="24" rx="2"/>
+              <rect x="200" y="70" width="18" height="24" rx="2"/>
+              <rect x="230" y="70" width="18" height="24" rx="2"/>
+              <rect x="260" y="70" width="18" height="24" rx="2"/>
+              <rect x="290" y="70" width="18" height="24" rx="2"/>
+
+              <rect x="80" y="108" width="18" height="24" rx="2"/>
+              <rect x="110" y="108" width="18" height="24" rx="2"/>
+              <rect x="140" y="108" width="18" height="24" rx="2"/>
+              <rect x="170" y="108" width="18" height="24" rx="2"/>
+              <rect x="200" y="108" width="18" height="24" rx="2"/>
+              <rect x="230" y="108" width="18" height="24" rx="2"/>
+              <rect x="260" y="108" width="18" height="24" rx="2"/>
+              <rect x="290" y="108" width="18" height="24" rx="2"/>
+
+              <rect x="80" y="146" width="18" height="24" rx="2"/>
+              <rect x="110" y="146" width="18" height="24" rx="2"/>
+              <rect x="140" y="146" width="18" height="24" rx="2"/>
+              <rect x="170" y="146" width="18" height="24" rx="2"/>
+              <rect x="200" y="146" width="18" height="24" rx="2"/>
+              <rect x="230" y="146" width="18" height="24" rx="2"/>
+              <rect x="260" y="146" width="18" height="24" rx="2"/>
+              <rect x="290" y="146" width="18" height="24" rx="2"/>
+            </g>
+            <!-- entrance arch -->
+            <rect x="170" y="185" width="60" height="40" rx="30" fill="#c8b89a"/>
+            <rect x="180" y="195" width="40" height="30" fill="#a09078"/>
+            <!-- Fairmont sign -->
+            <rect x="145" y="195" width="110" height="18" rx="3" fill="#2d3896"/>
+            <text x="200" y="208" font-family="serif" font-weight="700" font-size="9" fill="white" text-anchor="middle">Fairmont</text>
+            <!-- SJ Media banner (left) -->
+            <rect x="55" y="100" width="45" height="70" rx="2" fill="#2d3896"/>
+            <text x="78" y="125" font-family="sans-serif" font-weight="800" font-size="7" fill="white" text-anchor="middle">SJ</text>
+            <text x="78" y="135" font-family="sans-serif" font-weight="600" font-size="5" fill="white" text-anchor="middle">Media</text>
+            <text x="78" y="144" font-family="sans-serif" font-weight="600" font-size="5" fill="white" text-anchor="middle">Marketing</text>
+            <text x="78" y="153" font-family="sans-serif" font-weight="600" font-size="5" fill="white" text-anchor="middle">Conference</text>
+            <!-- SJ Media banner (right) -->
+            <rect x="300" y="100" width="45" height="70" rx="2" fill="#2d3896"/>
+            <text x="323" y="125" font-family="sans-serif" font-weight="800" font-size="7" fill="white" text-anchor="middle">SJ</text>
+            <text x="323" y="135" font-family="sans-serif" font-weight="600" font-size="5" fill="white" text-anchor="middle">Media</text>
+            <text x="323" y="144" font-family="sans-serif" font-weight="600" font-size="5" fill="white" text-anchor="middle">Marketing</text>
+            <text x="323" y="153" font-family="sans-serif" font-weight="600" font-size="5" fill="white" text-anchor="middle">Conference</text>
+            <!-- cable car outline -->
+            <rect x="100" y="200" width="60" height="30" rx="4" fill="#d4a843" stroke="#b8922e" stroke-width="1.5"/>
+            <rect x="108" y="205" width="12" height="16" rx="1" fill="#a0c8e0"/>
+            <rect x="126" y="205" width="12" height="16" rx="1" fill="#a0c8e0"/>
+            <rect x="144" y="205" width="12" height="16" rx="1" fill="#a0c8e0"/>
+            <circle cx="110" cy="230" r="5" fill="#555"/>
+            <circle cx="150" cy="230" r="5" fill="#555"/>
+            <!-- people -->
+            <ellipse cx="200" cy="218" rx="5" ry="8" fill="#7986cb" opacity="0.7"/>
+            <ellipse cx="215" cy="216" rx="5" ry="8" fill="#5c6bc0" opacity="0.7"/>
+            <ellipse cx="230" cy="218" rx="5" ry="8" fill="#7986cb" opacity="0.7"/>
+            <ellipse cx="245" cy="216" rx="5" ry="8" fill="#5c6bc0" opacity="0.7"/>
+            <ellipse cx="260" cy="218" rx="5" ry="8" fill="#7986cb" opacity="0.7"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 4: ACTIVITIES -->
+<section id="activities">
+  <div class="container">
+    <div class="two-col">
+      <div class="fade-in">
+        <h2 class="slide-title">Overview of activities</h2>
+        <ul class="bullet-list">
+          <li><span class="icon">●</span><span>Live content creation stations</span></li>
+          <li><span class="icon">●</span><span>Data driven marketing stations</span></li>
+          <li><span class="icon">●</span><span>Emerging social media platforms workshops</span></li>
+          <li><span class="icon">●</span><span>Networking through social media collaborations</span></li>
+          <li><span class="icon">●</span><span>Notable speakers from the marketing industry</span></li>
+        </ul>
+      </div>
+      <div class="fade-in fade-in-delay-2">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;">
+            <defs>
+              <linearGradient id="hallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#1a1060"/>
+                <stop offset="100%" style="stop-color:#2d3896"/>
+              </linearGradient>
+            </defs>
+            <!-- elegant hall background -->
+            <rect width="400" height="300" fill="#f5f0e8"/>
+            <!-- ceiling -->
+            <rect y="0" width="400" height="60" fill="#e8ddd0"/>
+            <!-- ornate ceiling pattern -->
+            <rect x="150" y="5" width="100" height="50" rx="4" fill="rgba(0,0,0,0.05)"/>
+            <ellipse cx="200" cy="30" rx="40" ry="20" fill="rgba(212,180,120,0.3)"/>
+            <!-- left wall -->
+            <rect x="0" y="0" width="80" height="300" fill="#e0d4c0"/>
+            <!-- right wall -->
+            <rect x="320" y="0" width="80" height="300" fill="#e0d4c0"/>
+            <!-- floor -->
+            <rect y="240" width="400" height="60" fill="#c8bca8"/>
+            <!-- SJ Media banner left -->
+            <rect x="20" y="60" width="50" height="160" rx="3" fill="#2d3896"/>
+            <text x="45" y="100" font-family="sans-serif" font-weight="800" font-size="8" fill="white" text-anchor="middle">SJ</text>
+            <text x="45" y="113" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">MEDIA</text>
+            <text x="45" y="124" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">MARKETING</text>
+            <text x="45" y="135" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">CONFERENCE</text>
+            <rect x="24" y="145" width="42" height="1" fill="rgba(255,255,255,0.4)"/>
+            <text x="45" y="160" font-family="sans-serif" font-size="5" fill="rgba(255,255,255,0.8)" text-anchor="middle">WELCOME</text>
+            <!-- SJ Media banner right -->
+            <rect x="330" y="60" width="50" height="160" rx="3" fill="#2d3896"/>
+            <text x="355" y="100" font-family="sans-serif" font-weight="800" font-size="8" fill="white" text-anchor="middle">SJ</text>
+            <text x="355" y="113" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">MEDIA</text>
+            <text x="355" y="124" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">MARKETING</text>
+            <text x="355" y="135" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">CONFERENCE</text>
+            <!-- crowd of networkers -->
+            <g opacity="0.85">
+              <!-- group left -->
+              <ellipse cx="100" cy="210" rx="14" ry="18" fill="#4a5568"/>
+              <ellipse cx="125" cy="205" rx="14" ry="18" fill="#2d3748"/>
+              <ellipse cx="150" cy="212" rx="14" ry="18" fill="#4a5568"/>
+              <!-- group center -->
+              <ellipse cx="185" cy="208" rx="14" ry="18" fill="#3d4f6e"/>
+              <ellipse cx="210" cy="205" rx="14" ry="18" fill="#2c3e6b"/>
+              <ellipse cx="235" cy="210" rx="14" ry="18" fill="#3d4f6e"/>
+              <!-- group right -->
+              <ellipse cx="260" cy="207" rx="14" ry="18" fill="#2d3748"/>
+              <ellipse cx="285" cy="210" rx="14" ry="18" fill="#4a5568"/>
+              <ellipse cx="310" cy="205" rx="14" ry="18" fill="#2d3748"/>
+              <!-- back row -->
+              <ellipse cx="110" cy="180" rx="11" ry="14" fill="#718096" opacity="0.7"/>
+              <ellipse cx="140" cy="176" rx="11" ry="14" fill="#4a5568" opacity="0.7"/>
+              <ellipse cx="170" cy="180" rx="11" ry="14" fill="#718096" opacity="0.7"/>
+              <ellipse cx="200" cy="175" rx="11" ry="14" fill="#4a5568" opacity="0.7"/>
+              <ellipse cx="230" cy="180" rx="11" ry="14" fill="#718096" opacity="0.7"/>
+              <ellipse cx="260" cy="176" rx="11" ry="14" fill="#4a5568" opacity="0.7"/>
+              <ellipse cx="290" cy="180" rx="11" ry="14" fill="#718096" opacity="0.7"/>
+            </g>
+            <!-- drink glasses -->
+            <rect x="183" y="224" width="4" height="10" rx="1" fill="rgba(255,255,255,0.6)"/>
+            <rect x="240" y="222" width="4" height="10" rx="1" fill="rgba(255,255,255,0.6)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 5: CHALLENGE #1 -->
+<section id="challenge1">
+  <div class="container">
+    <div class="fade-in">
+      <h2 class="slide-title">Challenge &amp; Resolution #1</h2>
+    </div>
+    <div class="challenge-grid" style="margin-top:2rem;">
+      <div class="challenge-col problem fade-in fade-in-delay-1">
+        <h3>The Challenge</h3>
+        <ul class="challenge-bullet">
+          <li><span class="sym">□</span><span>Venue originally was only allowing a capacity of 500</span></li>
+          <li><span class="sym">□</span><span>Expected attendees list was at 750</span></li>
+          <li><span class="sym">□</span><span>Venue wouldn't accommodate to our needs</span></li>
+          <li><span class="sym">□</span><span>So what's the move?</span></li>
+        </ul>
+      </div>
+      <div class="challenge-col resolution fade-in fade-in-delay-2">
+        <h3>The Resolution</h3>
+        <ul class="challenge-bullet">
+          <li>
+            <span class="sym">★</span>
+            <div>
+              <div>Showed them the benefits of accommodating to our needs</div>
+              <ul class="sub-bullet">
+                <li><span class="sym">○</span><span>Exposure of venue for future events</span></li>
+                <li><span class="sym">○</span><span>Strengthen our relationship with them</span></li>
+                <li><span class="sym">○</span><span>Additional revenue to be made</span></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 6: CHALLENGE #2 -->
+<section id="challenge2">
+  <div class="container">
+    <div class="fade-in">
+      <h2 class="slide-title">Challenge &amp; Resolution #2</h2>
+    </div>
+    <div class="challenge-grid" style="margin-top:2rem;">
+      <div class="challenge-col problem fade-in fade-in-delay-1">
+        <h3>The Challenge</h3>
+        <ul class="challenge-bullet">
+          <li>
+            <span class="sym">➤</span>
+            <div>
+              <div>Eagerness of keynote speakers to join the list</div>
+            </div>
+          </li>
+          <li>
+            <span class="sym">➤</span>
+            <div>
+              <div>Tight schedule only 2 days</div>
+              <ul class="sub-bullet">
+                <li><span class="sym">○</span><span>Not enough time to fit everyone</span></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="challenge-col resolution fade-in fade-in-delay-2">
+        <h3>The Resolution</h3>
+        <ul class="challenge-bullet">
+          <li><span class="sym">★</span><span>Explained busy schedule to hopeful participants</span></li>
+          <li><span class="sym">★</span><span>Provided opportunity to join us at next year's conference to secure their spot</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 7: FINAL OVERVIEW -->
+<section id="final-overview">
+  <div class="container">
+    <div class="two-col">
+      <div class="fade-in">
+        <h2 class="slide-title">Final Overview</h2>
+        <ul class="bullet-list" style="gap:1.2rem;">
+          <li style="flex-direction:column; align-items:flex-start; gap:0.35rem;">
+            <div style="display:flex;align-items:flex-start;gap:0.75rem;">
+              <span class="icon">●</span>
+              <span style="font-weight:600;">March 26, 2026 to March 27, 2026</span>
+            </div>
+            <div style="margin-left:1.75rem;display:flex;align-items:flex-start;gap:0.5rem;color:#555;">
+              <span>○</span><span>From 9am to 5pm</span>
+            </div>
+          </li>
+          <li style="flex-direction:column; align-items:flex-start; gap:0.35rem;">
+            <div style="display:flex;align-items:flex-start;gap:0.75rem;">
+              <span class="icon">●</span>
+              <span style="font-weight:600;">Fairmont Hotel in San Francisco</span>
+            </div>
+            <div style="margin-left:1.75rem;display:flex;align-items:flex-start;gap:0.5rem;color:#555;">
+              <span>○</span><span>Transportation provided if needed</span>
+            </div>
+          </li>
+          <li><span class="icon">●</span><span>List of insightful activities to strengthen media marketing</span></li>
+          <li><span class="icon">●</span><span>Keynote speakers in attendance</span></li>
+        </ul>
+      </div>
+      <div class="fade-in fade-in-delay-2">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;">
+            <defs>
+              <linearGradient id="eventBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#0a0a2a"/>
+                <stop offset="100%" style="stop-color:#1a1060"/>
+              </linearGradient>
+              <radialGradient id="glow1" cx="25%" cy="10%" r="40%">
+                <stop offset="0%" style="stop-color:#e040fb;stop-opacity:0.6"/>
+                <stop offset="100%" style="stop-color:#e040fb;stop-opacity:0"/>
+              </radialGradient>
+              <radialGradient id="glow2" cx="75%" cy="10%" r="40%">
+                <stop offset="0%" style="stop-color:#3d5af1;stop-opacity:0.5"/>
+                <stop offset="100%" style="stop-color:#3d5af1;stop-opacity:0"/>
+              </radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="url(#eventBg)"/>
+            <rect width="400" height="300" fill="url(#glow1)"/>
+            <rect width="400" height="300" fill="url(#glow2)"/>
+            <!-- confetti -->
+            <circle cx="60" cy="30" r="4" fill="#f97316" opacity="0.8"/>
+            <circle cx="150" cy="20" r="3" fill="#3d5af1" opacity="0.8"/>
+            <circle cx="250" cy="25" r="5" fill="#e040fb" opacity="0.8"/>
+            <circle cx="340" cy="35" r="3" fill="#f97316" opacity="0.8"/>
+            <circle cx="90" cy="50" r="4" fill="#3d5af1" opacity="0.7"/>
+            <circle cx="200" cy="15" r="3" fill="#fbbf24" opacity="0.8"/>
+            <circle cx="310" cy="45" r="5" fill="#e040fb" opacity="0.7"/>
+            <circle cx="380" cy="20" r="4" fill="#fbbf24" opacity="0.8"/>
+            <rect x="120" y="10" width="5" height="12" rx="1" fill="#fbbf24" opacity="0.7" transform="rotate(20,122,16)"/>
+            <rect x="280" y="8" width="5" height="12" rx="1" fill="#3d5af1" opacity="0.7" transform="rotate(-15,282,14)"/>
+            <rect x="45" y="70" width="5" height="12" rx="1" fill="#e040fb" opacity="0.6" transform="rotate(10,47,76)"/>
+            <!-- 3 large screens -->
+            <rect x="30" y="70" width="100" height="65" rx="3" fill="rgba(255,255,255,0.1)"/>
+            <rect x="35" y="75" width="90" height="55" rx="2" fill="rgba(0,0,0,0.4)"/>
+            <text x="80" y="96" font-family="sans-serif" font-weight="700" font-size="7" fill="#f97316" text-anchor="middle">THANK YOU!</text>
+            <text x="80" y="107" font-family="sans-serif" font-size="5" fill="white" text-anchor="middle">SJ Media Marketing</text>
+            <text x="80" y="117" font-family="sans-serif" font-size="5" fill="white" text-anchor="middle">Conference</text>
+            <text x="80" y="128" font-family="sans-serif" font-weight="700" font-size="6" fill="#64b5f6" text-anchor="middle">FINAL OVERVIEW</text>
+            <rect x="150" y="60" width="100" height="80" rx="3" fill="rgba(255,255,255,0.12)"/>
+            <rect x="155" y="65" width="90" height="70" rx="2" fill="rgba(0,0,0,0.35)"/>
+            <text x="200" y="95" font-family="sans-serif" font-weight="900" font-size="24" fill="white" text-anchor="middle">SJ</text>
+            <text x="200" y="112" font-family="sans-serif" font-size="6" fill="rgba(255,255,255,0.8)" text-anchor="middle">SEE YOU NEXT YEAR!</text>
+            <rect x="270" y="70" width="100" height="65" rx="3" fill="rgba(255,255,255,0.1)"/>
+            <rect x="275" y="75" width="90" height="55" rx="2" fill="rgba(0,0,0,0.4)"/>
+            <text x="320" y="96" font-family="sans-serif" font-weight="700" font-size="7" fill="#f97316" text-anchor="middle">THANK YOU!</text>
+            <text x="320" y="107" font-family="sans-serif" font-size="5" fill="white" text-anchor="middle">SJ Media Marketing</text>
+            <text x="320" y="117" font-family="sans-serif" font-size="5" fill="white" text-anchor="middle">Conference</text>
+            <text x="320" y="128" font-family="sans-serif" font-weight="700" font-size="6" fill="#64b5f6" text-anchor="middle">FINAL OVERVIEW</text>
+            <!-- stage with people -->
+            <rect x="100" y="160" width="200" height="15" rx="3" fill="rgba(255,255,255,0.15)"/>
+            <!-- figures on stage -->
+            <g fill="rgba(200,200,255,0.6)">
+              <ellipse cx="160" cy="155" rx="8" ry="12"/>
+              <ellipse cx="185" cy="152" rx="8" ry="12"/>
+              <ellipse cx="210" cy="155" rx="8" ry="12"/>
+              <ellipse cx="235" cy="152" rx="8" ry="12"/>
+              <ellipse cx="258" cy="155" rx="8" ry="12"/>
+            </g>
+            <!-- massive crowd -->
+            <g opacity="0.5">
+              <ellipse cx="50" cy="220" rx="10" ry="13" fill="#3949ab"/>
+              <ellipse cx="75" cy="215" rx="10" ry="13" fill="#2d3896"/>
+              <ellipse cx="100" cy="222" rx="10" ry="13" fill="#3949ab"/>
+              <ellipse cx="125" cy="218" rx="10" ry="13" fill="#2d3896"/>
+              <ellipse cx="150" cy="221" rx="10" ry="13" fill="#3949ab"/>
+              <ellipse cx="175" cy="216" rx="10" ry="13" fill="#2d3896"/>
+              <ellipse cx="200" cy="220" rx="10" ry="13" fill="#3949ab"/>
+              <ellipse cx="225" cy="216" rx="10" ry="13" fill="#2d3896"/>
+              <ellipse cx="250" cy="220" rx="10" ry="13" fill="#3949ab"/>
+              <ellipse cx="275" cy="215" rx="10" ry="13" fill="#2d3896"/>
+              <ellipse cx="300" cy="222" rx="10" ry="13" fill="#3949ab"/>
+              <ellipse cx="325" cy="218" rx="10" ry="13" fill="#2d3896"/>
+              <ellipse cx="350" cy="221" rx="10" ry="13" fill="#3949ab"/>
+              <ellipse cx="375" cy="216" rx="10" ry="13" fill="#2d3896"/>
+              <!-- row 2 -->
+              <ellipse cx="60" cy="248" rx="12" ry="16" fill="#283593"/>
+              <ellipse cx="90" cy="244" rx="12" ry="16" fill="#3949ab"/>
+              <ellipse cx="120" cy="250" rx="12" ry="16" fill="#283593"/>
+              <ellipse cx="150" cy="246" rx="12" ry="16" fill="#3949ab"/>
+              <ellipse cx="180" cy="250" rx="12" ry="16" fill="#283593"/>
+              <ellipse cx="210" cy="244" rx="12" ry="16" fill="#3949ab"/>
+              <ellipse cx="240" cy="248" rx="12" ry="16" fill="#283593"/>
+              <ellipse cx="270" cy="244" rx="12" ry="16" fill="#3949ab"/>
+              <ellipse cx="300" cy="250" rx="12" ry="16" fill="#283593"/>
+              <ellipse cx="330" cy="246" rx="12" ry="16" fill="#3949ab"/>
+              <ellipse cx="360" cy="250" rx="12" ry="16" fill="#283593"/>
+            </g>
+            <!-- arms raised -->
+            <g stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none">
+              <line x1="100" y1="210" x2="90" y2="195"/>
+              <line x1="100" y1="210" x2="110" y2="195"/>
+              <line x1="200" y1="208" x2="190" y2="193"/>
+              <line x1="200" y1="208" x2="210" y2="193"/>
+              <line x1="300" y1="210" x2="290" y2="195"/>
+              <line x1="300" y1="210" x2="310" y2="195"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 8: Q&A -->
+<section id="qa">
+  <div class="container">
+    <div class="qa-title fade-in">Q &amp; A</div>
+    <div class="thank-you fade-in fade-in-delay-1">Thank you</div>
+    <div class="website-block fade-in fade-in-delay-2">
+      <div>Website:</div>
+      <a href="https://sites.google.com/sjsu.edu/sjmedia/home" target="_blank" rel="noopener">
+        https://sites.google.com/sjsu.edu/sjmedia/home
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Fade-in on scroll
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.15 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // Scroll dots
+  const sections = ['hero','purpose','when-where','activities','challenge1','challenge2','final-overview','qa'];
+  const dots = document.querySelectorAll('.scroll-dot');
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      document.getElementById(sections[i]).scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  const sectionEls = sections.map(id => document.getElementById(id));
+  window.addEventListener('scroll', () => {
+    let current = 0;
+    sectionEls.forEach((el, i) => {
+      if (el && window.scrollY >= el.offsetTop - window.innerHeight / 2) current = i;
+    });
+    dots.forEach((d, i) => d.classList.toggle('active', i === current));
+  }, { passive: true });
+</script>
+</body>
+</html>
